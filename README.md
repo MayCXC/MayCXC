@@ -17,11 +17,11 @@ $$ -->
 
 * [**sqlite-git**](https://github.com/MayCXC/sqlite-git) *(C/sqlite3.h/git2.h)* - SQLite git plumbing and local helper backend via libgit2.
 
-* [**sqlite-fts5x**](https://github.com/MayCXC/sqlite-fts5x) *(C/sqlite3.h/fts5.h)* - SQLite patched FTS5 with store_offsets for seekable snippet decompression.
-
 * [**sqlite-mmr**](https://github.com/MayCXC/sqlite-mmr) *(C/sqlite3.h)* - SQLite Maximal Marginal Relevance reranking virtual table.
 
 * [**sqlite-zstd**](https://github.com/MayCXC/sqlite-zstd) *(C/sqlite3.h/zstd.h)* - SQLite zstd compression functions for seekable archives.
+
+* [**sqlite-fts5x**](https://github.com/MayCXC/sqlite-fts5x) *(C/sqlite3.h/fts5.h)* - SQLite patched FTS5 with store_offsets for seekable snippet decompression.
 
 * [**kink**](https://github.com/MayCXC/kink) *(Ruby)* - kink is an alternative loop.
 

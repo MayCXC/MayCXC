@@ -23,7 +23,7 @@ $$ -->
 
 * [**osa-mcp**](https://github.com/MayCXC/osa-mcp) *(TS/Bun/AppleScript/JXA)* - MCP server that generates tools from macOS scriptable apps via OSA.
 
-* [**aura**](https://github.com/MayCXC/aura) *(Python)* - bintree memory and deterministic context management for Hermes Agent
+* [**aura**](https://github.com/MayCXC/aura) *(Python)* - bintree memory and deterministic context management for Hermes Agent.
 
 * [**kink**](https://github.com/MayCXC/kink) *(Ruby)* - kink is an alternative loop.
 

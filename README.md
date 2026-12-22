@@ -21,6 +21,8 @@ $$ -->
 
 * [**sqlite-fts5x**](https://github.com/MayCXC/sqlite-fts5x) *(C/sqlite3.h/fts5.h)* - SQLite patched FTS5 with store_offsets for seekable snippet decompression.
 
+* [**clauditor-mcp**](https://github.com/MayCXC/clauditor-mcp) *(TS)* - MCP server that exposes claude code peer operations to other harnesses. 
+
 * [**osa-mcp**](https://github.com/MayCXC/osa-mcp) *(TS/Bun/AppleScript/JXA)* - MCP server that generates tools from macOS scriptable apps via OSA.
 
 * [**aura**](https://github.com/MayCXC/aura) *(Python)* - bintree memory and deterministic context management for Hermes Agent.
